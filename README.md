@@ -31,7 +31,7 @@
 
 **Gamma:** https://gamma.app/docs/-b9b1w93kzf5289n
 
-**PDF:** [practical-work-08/assets/presentation.pdf](practical-work-08/assets/presentation.pdf)
+**PDF:** [practical-work-08/assets/presentation.pdf](practical-works/practical-work-08/assets/presentation.pdf)
 
 ## Ход работ
 
